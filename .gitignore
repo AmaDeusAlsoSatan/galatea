@@ -1,0 +1,16 @@
+# Arquivos gerados
+*.svg
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs e temporários
+*.log
+*.tmp
